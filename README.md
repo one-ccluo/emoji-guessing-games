@@ -2,7 +2,11 @@
 
 一个打开网页就能玩的中文 emoji 猜题游戏，包含猜成语和猜歌曲两种玩法。
 
-**[在线试玩](https://one-ccluo.github.io/emoji-guessing-games/)** · [查看游戏源码](./index.html)
+**在线试玩：GitHub Pages 尚未成功发布** · [查看游戏源码](./index.html)
+
+## 游戏画面
+
+![emoji 猜成语游戏画面](./assets/idiom-game-screen.png)
 
 ## 游戏内容
 
@@ -12,7 +16,7 @@
 
 ## 如何游玩
 
-打开 [`index.html`](./index.html) 即可开始，无需安装、构建、服务器或额外素材文件。页面和题目数据都在这个 HTML 文件中；部署到 GitHub Pages 后，也可以通过上方链接直接访问。
+打开 [`index.html`](./index.html) 即可开始，无需安装、构建、服务器或额外素材文件。页面和题目数据都在这个 HTML 文件中。
 
 ## 技术实现
 
