@@ -1,3 +1,5 @@
+## 🎮 Play Online
+**[Click here to play the live demo](https://timely-yeot-2ffd0b.netlify.app/)**
 # Emoji 猜猜乐
 
 一个打开网页就能玩的中文 emoji 猜题游戏，包含猜成语和猜歌曲两种玩法。
