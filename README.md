@@ -18,7 +18,7 @@
 
 ## 如何游玩
 
-打开 [`index.html`](./index.html) 即可开始，无需安装、构建、服务器或额外素材文件。页面和题目数据都在这个 HTML 文件中。
+在线试玩：[点击开始玩游戏](https://timely-yeot-2ffd0b.netlify.app/) · [查看游戏源码](https://github.com/one-ccluo/emoji-guessing-games)
 
 ## 技术实现
 
