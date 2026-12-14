@@ -1,21 +1,30 @@
-# Emoji Guessing Games
+# Emoji 猜猜乐
 
-A standalone Chinese-language browser game collection: guess idioms and songs from emoji clues.
+一个打开网页就能玩的中文 emoji 猜题游戏，包含猜成语和猜歌曲两种玩法。
 
-## Play
+**[在线试玩](https://one-ccluo.github.io/emoji-guessing-games/)** · [查看游戏源码](./index.html)
 
-Open [`index.html`](./index.html) in a modern browser. No installation, server, or external assets are required. You can also host this repository as a static website with GitHub Pages.
+## 游戏内容
 
-## Games
+- **emoji 猜成语**：150 道题，分为五组。
+- **emoji 猜歌曲**：60 道题，根据 emoji 线索猜歌名。
+- 单页切换两种玩法，支持桌面浏览器和手机屏幕。
 
-- **Guess the idiom**: 150 questions across five groups.
-- **Guess the song**: 60 questions with emoji clues.
-- Works as a single self-contained HTML file and adapts to mobile screens.
+## 如何游玩
 
-## Attribution
+打开 [`index.html`](./index.html) 即可开始，无需安装、构建、服务器或额外素材文件。页面和题目数据都在这个 HTML 文件中；部署到 GitHub Pages 后，也可以通过上方链接直接访问。
 
-Some emoji artwork is from [Twemoji](https://github.com/twitter/twemoji), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution is included in the game page.
+## 技术实现
 
-## License
+- 纯 HTML、CSS 和 JavaScript，单文件结构。
+- 不依赖框架、构建工具或运行时服务。
+- 游戏题目与所需图像资源内嵌在页面中。
+- 桌面和移动端自适应布局。
 
-No open-source license has been specified for this project. All rights remain with their respective owners unless a license is added.
+## 图片署名
+
+页面中使用的部分 emoji 图像来自 [Twemoji](https://github.com/twitter/twemoji)，采用 [Creative Commons Attribution 4.0 International（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/) 许可。游戏页面内也注明了来源。
+
+## 许可证
+
+本仓库目前尚未选择项目代码的开源许可证。仓库公开可见，但在添加许可证前，代码仍保留原作者权利；Twemoji 图像素材仍按其自身许可证使用。
